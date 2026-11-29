@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>be.PRO</title>
+  <meta name="description" content="Закрытый онлайн-курс be.PRO для мастеров маникюра. Работа с гелем, тонкая и прочная архитектура без отслоек, безопасное снятие и чёткие формы." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link type="image/x-icon" href="/preview.jpg" rel="shortcut icon">
+  <link type="Image/x-icon" href="/images/preview.jpg" rel="icon">
+</head>
+<body>
+
+  <!-- Навигация -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo">be.<span>PRO</span></a>
+      <nav class="nav" id="nav">
+        <a href="#for-whom" class="nav__link">Для кого</a>
+        <a href="#about" class="nav__link">Об авторе</a>
+        <a href="#program" class="nav__link">Программа</a>
+        <a href="#gallery" class="nav__link">Работы</a>
+        <a href="#pricing" class="nav__link">Стоимость</a>
+        <a href="https://t.me/gsliss" target="_blank" rel="noopener noreferrer" class="btn btn--small">Записаться</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Первый экран (Hero) с параллаксом -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" data-parallax="0.28">
+        <!-- Подставь сюда главное фото маникюра крупным планом -->
+        <img src="images/hero.jpg" alt="Эстетичный маникюр гелем" onerror="this.style.display='none'" />
+      </div>
+      <div class="hero__overlay"></div>
+
+      <div class="container hero__content" data-parallax="-0.08">
+        <p class="hero__eyebrow reveal">Закрытый онлайн-курс</p>
+        <h1 class="hero__title reveal">
+          be.PRO
+          <span class="hero__subtitle">Изящные ногти без отслоек и лишней толщины</span>
+        </h1>
+        <p class="hero__desc reveal">
+          Система работы с гелем для мастеров, которые хотят делать чистый маникюр,
+          строить прочную архитектуру и уверенно брать клиентов без страха замечаний.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#pricing" class="btn btn--primary">Присоединиться к курсу</a>
+          <a href="#program" class="btn btn--ghost">Смотреть программу</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Для кого курс и результаты -->
+    <section class="section section--light" id="for-whom">
+      <!-- <div class="parallax-decor parallax-decor--circle" data-parallax="0.15"></div> -->
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Кому подойдёт</span>
+          <h2 class="section-title">Если ты мастер с небольшим опытом</h2>
+        </div>
+
+        <div class="split-cards">
+          <div class="info-card info-card--gray reveal">
+            <h3 class="info-card__title">Устала сталкиваться с этим?</h3>
+            <ul class="clean-list clean-list--dash">
+              <li>Отслойки появляются уже через неделю после процедуры</li>
+              <li>«Поплывшая» архитектура и неровные блики</li>
+              <li>Долгое и травматичное снятие старого покрытия</li>
+              <li>Замечания от клиентов и неуверенность в своей работе</li>
+            </ul>
+            <p class="info-card__note">Тогда этот курс собран именно для тебя.</p>
+          </div>
+
+          <div class="info-card info-card--beige reveal">
+            <h3 class="info-card__title">Чему ты научишься на be.PRO</h3>
+            <ul class="clean-list clean-list--check">
+              <li>Делать аккуратный маникюр без порезов и спешки</li>
+              <li>Правильно снимать покрытие — быстро и безопасно</li>
+              <li>Строить архитектуру, которая держится и выглядит дорого</li>
+              <li>Разбираться в видах баз и гелей, проверять материалы в работе</li>
+              <li>Уверенно работать с гель-желе и сложными ногтями</li>
+              <li>Выпиливать чёткие формы квадрат и овал</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Об авторе -->
+    <section class="section section--beige" id="about">
+      <div class="container about">
+        <div class="about__media reveal">
+          <div class="about__photo-wrap" data-parallax="0.09">
+            <!-- Фото Елизаветы или её студии -->
+            <img src="images/author.jpg" alt="Елизавета — автор курса be.PRO" onerror="this.classList.add('is-empty')" />
+            <div class="photo-placeholder">Фото Елизаветы<br /><span>images/author.jpg</span></div>
+          </div>
+        </div>
+
+        <div class="about__content reveal">
+          <span class="section-label">Об авторе</span>
+          <h2 class="section-title">Привет, я Елизавета</h2>
+          <div class="about__text">
+            <p>
+              Я в nail-индустрии уже <strong>более 5 лет</strong>. Работаю в собственной уютной,
+              полностью оборудованной студии и веду стабильную базу из <strong>более чем 60 постоянных клиентов</strong>.
+            </p>
+            <p>
+              В своей практике я работаю исключительно с гелем и учу делать именно то покрытие,
+              за которым клиенты возвращаются снова и снова — <strong>тонкое, эстетичное и по-настоящему прочное</strong>.
+            </p>
+            <p>
+              Главный секрет носибельности — не «волшебная баночка», а понимание логики:
+              я подбираю материалы индивидуально под особенности каждой ногтевой пластины,
+              благодаря чему покрытие носится без единой отслойки. Всеми этими схемами я делюсь внутри <strong>be.PRO</strong>.
+            </p>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <span class="stat__num">5+ лет</span>
+              <span class="stat__label">опыта в маникюре</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">60+</span>
+              <span class="stat__label">постоянных клиентов</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">~1 час</span>
+              <span class="stat__label">среднее время работы</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Программа курса (таймлайн) -->
+    <section class="section section--light" id="program">
+      <!-- <div class="parallax-decor parallax-decor--arch" data-parallax="-0.12"></div> -->
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="section-label">Содержание</span>
+          <h2 class="section-title">Программа курса</h2>
+          <p class="section-subtitle">
+            Без воды. Только практика, подробные разборы и реальные схемы, которые работают.
+            Каждый блок состоит из двух частей: сначала подробная теория, затем короткие видео с каждым этапом.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <span class="timeline__badge">Модуль 1</span>
+            <h3 class="timeline__title">Материаловедение и подготовка</h3>
+            <ul class="timeline__list">
+              <li>Виды баз и гелей: как подбирать материал под разную ногтевую пластину</li>
+              <li>Проверка баз и гелей в работе, подбор вспомогательных жидкостей</li>
+              <li>Разбор фрез для безопасной и быстрой работы</li>
+            </ul>
+            <div class="tags">
+              <span>#базы</span><span>#гель</span><span>#жидкости</span><span>#фрезы</span>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <span class="timeline__badge">Модуль 2</span>
+            <h3 class="timeline__title">Снятие и чистый маникюр</h3>
+            <ul class="timeline__list">
+              <li>Быстрое и безопасное снятие без пропилов и жжения</li>
+              <li>Техника аккуратного маникюра без порезов и спешки</li>
+              <li>Правильная подложка для идеальной сцепки без отслоек</li>
+            </ul>
+            <div class="tags">
+              <span>#снятие</span><span>#маникюр</span><span>#подложка</span>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <span class="timeline__badge">Модуль 3</span>
+            <h3 class="timeline__title">Архитектура, гель-желе и сложные ногти</h3>
+            <ul class="timeline__list">
+              <li>Построение тонкой и прочной архитектуры, которая выглядит дорого</li>
+              <li>Работа с гель-желе: укрепление длины, ремонт трещин</li>
+              <li>Исправление «клюющих» ногтей</li>
+            </ul>
+            <div class="tags">
+              <span>#архитектура</span><span>#гельжеле</span><span>#клюющие</span><span>#укреплениедлины</span><span>#трещины</span>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <span class="timeline__badge">Модуль 4</span>
+            <h3 class="timeline__title">Чёткие формы и идеальное покрытие</h3>
+            <ul class="timeline__list">
+              <li>Схемы опила: чёткий квадрат и аккуратный овал</li>
+              <li>Покрытие цветником и финишное выравнивание топом</li>
+            </ul>
+            <div class="tags">
+              <span>#опилквадрат</span><span>#опиловал</span><span>#цветник</span><span>#топ</span>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--bonus reveal">
+            <div class="timeline__dot"></div>
+            <span class="timeline__badge">Бонусный блок</span>
+            <h3 class="timeline__title">Дополнительные важные темы</h3>
+            <ul class="timeline__list">
+              <li>Грамотная стерилизация инструментов</li>
+              <li>Болезни ногтевой пластины: как распознать и что делать мастеру</li>
+              <li>Покрытие гель-лаком без «наплывов»</li>
+              <li>Как работать, если клиент просит ногти в «0»</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Галерея: До/После, Работы, Отзывы -->
+    <section class="section section--gray" id="gallery">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="section-label">Портфолио и результаты</span>
+          <h2 class="section-title">МОИ РАБОТЫ</h2>
+        </div>
+
+        <div class="gallery-filters reveal" role="tablist">
+          <button class="filter-btn is-active" data-filter="all">Все</button>
+          <button class="filter-btn" data-filter="compare">До / После</button>
+          <button class="filter-btn" data-filter="work">Работы</button>
+          <button class="filter-btn" data-filter="review">Отзывы</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+
+          <!-- 1. ДО / ПОСЛЕ #1 -->
+          <div class="gallery-card gallery-card--compare reveal" data-category="compare">
+            <div class="compare-slider" data-compare>
+              <img class="compare-slider__img compare-slider__img--after" src="images/after-1.jpg" alt="После — работа 1" onerror="this.classList.add('is-empty')" />
+              <div class="compare-slider__before-wrap">
+                <img class="compare-slider__img compare-slider__img--before" src="images/before-1.jpg" alt="До — работа 1" onerror="this.classList.add('is-empty')" />
+              </div>
+              <span class="compare-tag compare-tag--before">До</span>
+              <span class="compare-tag compare-tag--after">После</span>
+              <div class="compare-handle" aria-hidden="true">
+                <span class="compare-handle__line"></span>
+                <span class="compare-handle__knob">⇄</span>
+              </div>
+              <input type="range" min="0" max="100" value="50" class="compare-range" aria-label="Сравнение до и после 1" />
+            </div>
+            <div class="gallery-card__caption">Параллели восстановлены, форма четкая, тонкие с торца</div>
+          </div>
+
+          <!-- 2. ОТЗЫВ #1 -->
+          <div class="gallery-card gallery-card--review reveal" data-category="review">
+            <div class="review-box">
+              <span class="review-box__quote">“</span>
+              <p class="review-box__text">
+                Очень комфортный мастер, приятная обстановка, хожу к ней уже не раз хорошо держутся ногти, с ней комфортно общаться, советую!!!
+              </p>
+              <div class="review-box__author">
+                <strong>Отзыв из Telegram</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. ОБЫЧНАЯ РАБОТА #1 -->
+          <div class="gallery-card gallery-card--work reveal" data-category="work">
+            <div class="work-img-wrap">
+              <img src="images/work-1.jpg" alt="Пример работы 1" onerror="this.classList.add('is-empty')" />
+              <div class="photo-placeholder">Работа 1<br /><span>images/work-1.jpg</span></div>
+            </div>
+            <div class="gallery-card__caption">Коррекция гелем желе + гелем + френч</div>
+          </div>
+
+          <!-- 4. ОБЫЧНАЯ РАБОТА #2 -->
+          <div class="gallery-card gallery-card--work reveal" data-category="work">
+            <div class="work-img-wrap">
+              <img src="images/work-2.jpg" alt="Пример работы 2" onerror="this.classList.add('is-empty')" />
+              <div class="photo-placeholder">Работа 2<br /><span>images/work-2.jpg</span></div>
+            </div>
+            <div class="gallery-card__caption">Наращивание с применением стекловолокна и тонкий френч</div>
+          </div>
+
+          <!-- 5. ДО / ПОСЛЕ #2 -->
+          <div class="gallery-card gallery-card--compare reveal" data-category="compare">
+            <div class="compare-slider" data-compare>
+              <img class="compare-slider__img compare-slider__img--after" src="images/after-2.jpg" alt="После — работа 2" onerror="this.classList.add('is-empty')" />
+              <div class="compare-slider__before-wrap">
+                <img class="compare-slider__img compare-slider__img--before" src="images/before-2.jpg" alt="До — работа 2" onerror="this.classList.add('is-empty')" />
+              </div>
+              <span class="compare-tag compare-tag--before">До</span>
+              <span class="compare-tag compare-tag--after">После</span>
+              <div class="compare-handle" aria-hidden="true">
+                <span class="compare-handle__line"></span>
+                <span class="compare-handle__knob">⇄</span>
+              </div>
+              <input type="range" min="0" max="100" value="50" class="compare-range" aria-label="Сравнение до и после 2" />
+            </div>
+            <div class="gallery-card__caption">Достроили стенки, тонко выложили комбинацию геля и геля желе</div>
+          </div>
+
+          <!-- 6. ОБЫЧНАЯ РАБОТА #3 -->
+          <div class="gallery-card gallery-card--work reveal" data-category="work">
+            <div class="work-img-wrap">
+              <img src="images/work-3.jpg" alt="Пример работы 3" onerror="this.classList.add('is-empty')" />
+              <div class="photo-placeholder">Работа 3<br /><span>images/work-3.jpg</span></div>
+            </div>
+            <div class="gallery-card__caption">Коррекция + цвет под кутикулу</div>
+          </div>
+
+          <!-- 7. ОТЗЫВ #2 -->
+          <div class="gallery-card gallery-card--review reveal" data-category="review">
+            <div class="review-box">
+              <span class="review-box__quote">“</span>
+              <p class="review-box__text">
+                Самое главное в мастерах, это подход индивидуальный к каждому клиенту и ты очень с этим справляешься 🫶 и 
+                всегда терпишь мою большую фантазию и воплощаешь её в реальность, если я стану миллионером то я открою тебе салон
+              </p>
+              <div class="review-box__author">
+                <strong>Отзыв из Telegram</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8. ДО / ПОСЛЕ #3 -->
+          <div class="gallery-card gallery-card--compare reveal" data-category="compare">
+            <div class="compare-slider" data-compare>
+              <img class="compare-slider__img compare-slider__img--after" src="images/after-3.jpg" alt="После — работа 3" onerror="this.classList.add('is-empty')" />
+              <div class="compare-slider__before-wrap">
+                <img class="compare-slider__img compare-slider__img--before" src="images/before-3.jpg" alt="До — работа 3" onerror="this.classList.add('is-empty')" />
+              </div>
+              <span class="compare-tag compare-tag--before">До</span>
+              <span class="compare-tag compare-tag--after">После</span>
+              <div class="compare-handle" aria-hidden="true">
+                <span class="compare-handle__line"></span>
+                <span class="compare-handle__knob">⇄</span>
+              </div>
+              <input type="range" min="0" max="100" value="50" class="compare-range" aria-label="Сравнение до и после 3" />
+            </div>
+            <div class="gallery-card__caption">Подняли кончик, выровняли</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Стоимость и доступ -->
+    <section class="section section--pricing" id="pricing">
+      <div class="container">
+        <div class="pricing-card reveal" data-parallax="0.04">
+          <span class="section-label">Тариф и условия</span>
+          <h2 class="pricing-card__title">Онлайн-курс «be.PRO»</h2>
+
+          <div class="pricing-card__price">
+            4 990 ₽
+          </div>
+
+          <hr class="pricing-card__divider" />
+
+          <ul class="pricing-card__features">
+            <li><strong>Доступ навсегда</strong> — закрытый Telegram-канал остаётся с тобой и пополняется новыми постами</li>
+            <li><strong>Теория + практика</strong> — подробные текстовые разборы и короткие видео с каждым этапом</li>
+            <li><strong>Обратная связь 2 месяца</strong> — разбор вопросов лично с Елизаветой</li>
+            <li><strong>Сертификат</strong> — выдаётся после прохождения курса</li>
+          </ul>
+
+          <a href="https://t.me/gsliss" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--large">
+            попасть на курс
+          </a>
+
+          <!-- <p class="pricing-card__hint">
+            Кнопка откроет личные сообщения Telegram <strong>@gsliss</strong> для оплаты и выдачи доступа в закрытый канал.
+          </p> -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- <footer class="footer">
+    <div class="container footer__inner">
+      <div class="logo">be.<span>PRO</span></div>
+      <p class="footer__copy">Автор курса — Елизавета</p>
+      <a href="https://t.me/gsliss" target="_blank" rel="noopener noreferrer" class="footer__tg">Telegram @gsliss</a>
+    </div>
+  </footer> -->
+
+  <script src="script.js"></script>
+</body>
+</html>
